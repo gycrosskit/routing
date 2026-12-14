@@ -3,7 +3,7 @@
 ===/Users/guoyang/.codex/worktrees/aoci-routing/routing/===
 .gitattributes[FC4T]: F:以 LF 文本检出维持 AOCI 原始字节指纹的跨平台一致 | R:- | A:- | S:-
 .gitignore[FC4T]: F:隔离构建缓存、归档和机器专属 Codex 配置 | R:- | A:- | S:本机连接配置还需从 AOCI Scope 排除
-AGENTS.md[SW7S]: F:规定路由组件边界、受控验证和 AOCI 认知流程 | R:code:docs/功能与平台差异.md | A:- | S:业务准入、来源认证、原生生命周期由宿主持有；索引语义必须依据真实证据创作
+AGENTS.md[SW7T]: F:按任务核对路由组件契约、三端调用者和受控验证，规定 AOCI 增量维护 | R:code:docs/功能与平台差异.md | A:- | S:业务准入、来源认证和原生生命周期由宿主承担，独立消费者与发布制品验证不能用轻量检查替代
 CHANGELOG.md[SV4T]: F:记录 1.0.1 对 JitPack sources 变体的正规化修复 | R:code:scripts/jitpack-metadata.py | A:- | S:待发布是历史表述，当前正式状态核对根 README 与回执
 LICENSE[SG3M]: F:声明 Apache 2.0 授权、分发条件和免责声明 | R:- | A:- | S:-
 README.md[SW8T]: F:提供路由core与KSP安装、最小使用和宿主准入边界并链接AOCI与合同 | R:code:docs/功能与平台差异.md,code:docs/开发与验证.md | A:- | S:decodePublicTarget不认证来源，解析成功不代表有权导航；compiler JVM21只在构建期使用
